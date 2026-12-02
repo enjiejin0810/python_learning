@@ -33,6 +33,7 @@ print (-b - (math.sqrt(b**2 - 4*a*c)) / (2 * a ))
 #偏胖: 25 < user_BMI <= 30
 #肥胖 user_BMI > 30
 
+<<<<<<< Updated upstream
 #if user_BMI <= 18.5:
 #    print("您的体质偏瘦")
 #elif 18.5 < user_BMI <= 25:
@@ -54,4 +55,14 @@ for n in nums:
 char = "loop"
 for ch in char:
     print(ch.upper())
+=======
+if user_BMI <= 18.5:
+    print("您的体质偏瘦")
+elif 18.5 < user_BMI <= 25:
+    print("您的体质正常")
+elif 25 < user_BMI <= 30:
+    print("您的体质偏胖")
+else:
+    print("您的体质肥胖")
+>>>>>>> Stashed changes
 
