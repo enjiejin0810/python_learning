@@ -44,26 +44,84 @@
 
 # new_func()
 
-#Q4
-def main():
-    plate = input("Plate: ")
-    if is_valid(plate):
-        print("Valid")
-    else:
-        print("Invalid")
+# #Q4
+# def main():
+#     plate = input("Plate: ")
+#     if is_valid(plate):
+#         print("Valid")
+#     else:
+#         print("Invalid")
 
 
-def is_valid(s):
-    if len(s)<2 or len(s)>6:
-        return False
+# def is_valid(s):
+#     if len(s)<2 or len(s)>6:
+#         return False
 
-    if not s[0:2].isalpha():
-        return False
+#     if not s[0:2].isalpha():
+#         return False
 
-    if not s.isalnum():
-        return False
+#     if not s.isalnum():
+#         return False
 
-    #for 
-    return True
+#     #for 
+#     return True
 
-main()
+# main()
+
+# name=input("firstName: ")
+
+# for c in name:
+#     if c.isupper():
+#         print("_" + c.lower(), end="")
+
+#     else:
+#         print(c,end="")
+
+# amount_due = 50
+
+# while amount_due > 0:
+#     print("Amount Due: ", amount_due)
+
+#     coin = int(input("Insert Coin: "))
+
+#     if coin==25 or coin==10 or coin==5:
+#         amount_due -= coin
+
+# print("Amount Due: ", -amount_due)
+
+
+
+#Q5
+
+fruits = {
+    "apple":130,
+    "avocado":50,
+    "banana":110,
+    "cantaloupe":50,
+    "grapefruit":60,
+    "grapes":90,
+    "honeydew melon":50,
+    "kiwifruit":90,
+    "lemon":15,
+    "lime":20,
+    "nectarine":60,
+    "orange":80,
+    "peach":60,
+    "pear":100,
+    "pineapple":50,
+    "plums":70,
+    "strawberries":50,
+    "sweet cherries":100,
+    "tangerine":50,
+    "watermelon":80
+}
+
+fruit = input("input a fruit: ")
+
+fruit = fruit.lower()
+
+if fruit in fruits:
+    print(f"{fruit}: {fruits[fruit]} calories")
+
+else:
+    print("This doesn't exit!")
